@@ -8,6 +8,9 @@ export default function Home() {
         <p className="text-muted-foreground">Sumaker backup untuk kanim bjm</p>
       </div>
       <SuratTable />
+      <div>
+        <span>Powered by<a href="https://github.com/WinnFrss7" className="text-blue-500"> @lockbot</a></span>
+      </div>
     </div>
   )
 }
